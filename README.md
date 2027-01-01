@@ -5,7 +5,7 @@ Abra esta página no celular Android e toque no app que quer instalar.
 | App | Versão | Baixar |
 | --- | --- | --- |
 | **Passageiro** | 0.3.6 | [**Baixar passageiro**](https://github.com/InnovareCode/vuumbora-apps/raw/main/vuumbora-passageiro-0.3.6.apk) |
-| **Motorista** | 0.5.2 | [**Baixar motorista**](https://github.com/InnovareCode/vuumbora-apps/raw/main/vuumbora-motorista-0.5.2.apk) |
+| **Motorista** | 0.6.0 | [**Baixar motorista**](https://github.com/InnovareCode/vuumbora-apps/raw/main/vuumbora-motorista-0.6.0.apk) |
 
 ## Como instalar
 
